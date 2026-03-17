@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- 🌱 Currently Cybersecyurity MSc student at Politecnico di Torino
+- 🌱 Currently Cybersecurity MSc student at Politecnico di Torino
 - ⚡ Free time for baking, videogames, deep conversation
 - 📫 How to reach me: [Email](mailto:capitanioletizia@gmail.com)
 
