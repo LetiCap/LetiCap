@@ -3,6 +3,7 @@
 - 🌱 Currently Cybersecurity MSc student at Politecnico di Torino
 - ⚡ Free time for baking, videogames, deep conversation
 - 📫 How to reach me: [Email](mailto:capitanioletizia@gmail.com)
+- Linkedin: [Profile](www.linkedin.com/in/letizia-capitanio-link)
 
 <!--
 **LetiCap/LetiCap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
